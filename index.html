@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aman Yadav's personal portfolio website built purely with semantic HTML5 and modern CSS3." />
+  <title>Aman Yadav | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pure CSS Theme Toggle (hidden checkbox controls :checked state across the page) -->
+  <input type="checkbox" id="theme-toggle" class="sr-only theme-checkbox" aria-label="Toggle light theme" />
+
+  <div class="page-wrapper" id="top">
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#top" class="brand" aria-label="Aman Yadav Portfolio Home">
+          <span class="brand-mark">AY</span>
+          <span class="brand-text">Aman Yadav<span class="accent-dot">.</span></span>
+        </a>
+
+        <!-- Pure CSS Mobile Menu Toggle -->
+        <input type="checkbox" id="nav-toggle" class="sr-only nav-checkbox" aria-label="Toggle navigation menu" />
+        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#journey" class="nav-link">Journey</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <label for="theme-toggle" class="theme-switch" title="Switch Light / Dark Mode">
+            <span class="theme-icon sun" aria-hidden="true">☀</span>
+            <span class="theme-icon moon" aria-hidden="true">☾</span>
+            <span class="theme-label">Theme</span>
+          </label>
+          <a href="#contact" class="btn btn-sm btn-primary header-cta">Hire Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="hero section" aria-labelledby="hero-title">
+        <!-- Pure HTML & CSS Animated Background (Sheru Bhai Motion + Money Shower) -->
+        <div class="hero-bg-stage" aria-hidden="true">
+          <!-- Optional: If you place a local MP4 video named "sheru-bhai-money.mp4" in this folder, uncomment below:
+          <video class="hero-bg-video" autoplay muted loop playsinline>
+            <source src="sheru-bhai-money.mp4" type="video/mp4" />
+          </video>
+          -->
+          <img src="sheru-bhai-avatar.jpg" alt="" class="hero-bg-photo bg-photo-1" />
+          <img src="sheru-bhai-ok.jpg" alt="" class="hero-bg-photo bg-photo-2" />
+          <div class="hero-bg-scrim"></div>
+
+          <div class="money-rain">
+            <!-- Shared Realistic US Dollar Currency & Gold Coin SVG Symbols -->
+            <svg class="money-defs" aria-hidden="true" width="0" height="0">
+              <defs>
+                <linearGradient id="usdPaper" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#e3ebd6" />
+                  <stop offset="50%" stop-color="#cfdec0" />
+                  <stop offset="100%" stop-color="#b7cda3" />
+                </linearGradient>
+                <linearGradient id="usdInk" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#285234" />
+                  <stop offset="100%" stop-color="#183823" />
+                </linearGradient>
+                <radialGradient id="goldCoinGrad" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#fef9c3" />
+                  <stop offset="35%" stop-color="#facc15" />
+                  <stop offset="75%" stop-color="#ca8a04" />
+                  <stop offset="100%" stop-color="#854d0e" />
+                </radialGradient>
+                <linearGradient id="goldRimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fef08a" />
+                  <stop offset="50%" stop-color="#d97706" />
+                  <stop offset="100%" stop-color="#fef08a" />
+                </linearGradient>
+              </defs>
+
+              <!-- Realistic US $100 Banknote -->
+              <symbol id="us-dollar-bill" viewBox="0 0 180 78">
+                <rect x="1.5" y="1.5" width="177" height="75" rx="4" fill="url(#usdPaper)" stroke="#244b30" stroke-width="2" />
+                <rect x="6" y="6" width="168" height="66" rx="2" fill="none" stroke="url(#usdInk)" stroke-width="2.2" />
+                <rect x="9.5" y="9.5" width="161" height="59" rx="1.5" fill="none" stroke="#457552" stroke-width="0.8" stroke-dasharray="2 1.5" />
+                <!-- Top Micro Banner -->
+                <text x="90" y="17.5" text-anchor="middle" font-family="Georgia, serif" font-size="5.2" font-weight="700" letter-spacing="0.8" fill="#1d4228">THE UNITED STATES OF AMERICA</text>
+                <!-- Corner 100 Denominations -->
+                <text x="14" y="21" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#183823">100</text>
+                <text x="166" y="21" text-anchor="end" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#183823">100</text>
+                <text x="14" y="64" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#183823">100</text>
+                <text x="166" y="64" text-anchor="end" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#183823">100</text>
+                <!-- Left Federal Reserve Seal & Serial -->
+                <circle cx="38" cy="39" r="10.5" fill="none" stroke="#1f462b" stroke-width="1.4" />
+                <circle cx="38" cy="39" r="7.5" fill="#2d5a3b" fill-opacity="0.18" stroke="#1f462b" stroke-width="0.8" />
+                <text x="38" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#183823">$</text>
+                <text x="23" y="55" font-family="monospace" font-size="4.2" font-weight="700" fill="#224b2e">LB 2026100 A</text>
+                <!-- Center Portrait Vignette Oval -->
+                <ellipse cx="90" cy="40" rx="22" ry="19" fill="#c7d8b6" stroke="#1d4228" stroke-width="1.6" />
+                <ellipse cx="90" cy="40" rx="18.5" ry="15.5" fill="none" stroke="#457552" stroke-width="0.7" stroke-dasharray="1.5 1" />
+                <circle cx="90" cy="34.5" r="6.2" fill="#264e33" fill-opacity="0.75" />
+                <path d="M77 52 C78 44, 102 44, 103 52 Z" fill="#264e33" fill-opacity="0.78" />
+                <!-- Right Treasury Seal & Serial -->
+                <circle cx="142" cy="39" r="10.5" fill="#16a34a" fill-opacity="0.22" stroke="#15803d" stroke-width="1.4" />
+                <text x="142" y="42.5" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#166534">$100</text>
+                <text x="126" y="27" font-family="monospace" font-size="4.2" font-weight="700" fill="#15803d">LB 2026100 A</text>
+                <!-- Bottom Banner -->
+                <text x="90" y="65.5" text-anchor="middle" font-family="Georgia, serif" font-size="5" font-weight="700" letter-spacing="0.7" fill="#1d4228">ONE HUNDRED DOLLARS</text>
+              </symbol>
+
+              <!-- Realistic Metallic Gold US Dollar Coin -->
+              <symbol id="us-dollar-coin" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="30" fill="url(#goldCoinGrad)" stroke="url(#goldRimGrad)" stroke-width="2.5" />
+                <circle cx="32" cy="32" r="25.5" fill="none" stroke="#713f12" stroke-width="1.1" stroke-dasharray="2 1.8" />
+                <circle cx="32" cy="32" r="22" fill="none" stroke="#fef08a" stroke-width="1" opacity="0.8" />
+                <path d="M16 18 A20 20 0 0 1 46 16" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.45" />
+                <text x="32" y="16.5" text-anchor="middle" font-family="Georgia, serif" font-size="5.2" font-weight="700" letter-spacing="0.6" fill="#713f12">UNITED STATES</text>
+                <text x="32" y="40.5" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#713f12">$</text>
+                <text x="32" y="39.5" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#fef9c3" opacity="0.72">$</text>
+                <text x="32" y="51.5" text-anchor="middle" font-family="Georgia, serif" font-size="5" font-weight="700" letter-spacing="0.6" fill="#713f12">ONE DOLLAR</text>
+              </symbol>
+            </svg>
+
+            <!-- Falling Realistic Dollar Bills & Gold Dollar Coins -->
+            <svg class="money-item bill" style="--x: 5%; --delay: -1s; --duration: 8.5s; --drift: 32px; --rot: 18deg;" viewBox="0 0 180 78"><use href="#us-dollar-bill" /></svg>
+            <svg class="money-item bill" style="--x: 18%; --delay: -4.2s; --duration: 9.5s; --drift: -28px; --rot: -22deg;" viewBox="0 0 180 78"><use href="#us-dollar-bill" /></svg>
+            <svg class="money-item coin" style="--x: 28%; --delay: -2.4s; --duration: 7.2s; --drift: 22px; --rot: 25deg;" viewBox="0 0 64 64"><use href="#us-dollar-coin" /></svg>
+            <svg class="money-item bill" style="--x: 42%; --delay: -5.8s; --duration: 10s; --drift: 40px; --rot: 15deg;" viewBox="0 0 180 78"><use href="#us-dollar-bill" /></svg>
+            <svg class="money-item bill" style="--x: 56%; --delay: -0.6s; --duration: 8.8s; --drift: -36px; --rot: -18deg;" viewBox="0 0 180 78"><use href="#us-dollar-bill" /></svg>
+            <svg class="money-item coin" style="--x: 68%; --delay: -3.5s; --duration: 7.8s; --drift: -20px; --rot: -28deg;" viewBox="0 0 64 64"><use href="#us-dollar-coin" /></svg>
+            <svg class="money-item bill" style="--x: 78%; --delay: -6.4s; --duration: 9.2s; --drift: 26px; --rot: 24deg;" viewBox="0 0 180 78"><use href="#us-dollar-bill" /></svg>
+            <svg class="money-item bill" style="--x: 90%; --delay: -2.9s; --duration: 8.2s; --drift: -30px; --rot: -14deg;" viewBox="0 0 180 78"><use href="#us-dollar-bill" /></svg>
+            <svg class="money-item coin" style="--x: 12%; --delay: -5.1s; --duration: 7.5s; --drift: 18px; --rot: 20deg;" viewBox="0 0 64 64"><use href="#us-dollar-coin" /></svg>
+            <svg class="money-item coin" style="--x: 84%; --delay: -1.7s; --duration: 8.0s; --drift: -24px; --rot: -22deg;" viewBox="0 0 64 64"><use href="#us-dollar-coin" /></svg>
+          </div>
+        </div>
+        <div class="hero-bg-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="status-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Available for Freelance &amp; Full-Time Roles</span>
+            </div>
+
+            <h1 id="hero-title" class="hero-title">
+              Hi, I'm <span class="gradient-text">Aman Yadav</span>.<br />
+              I craft clean, responsive web experiences.
+            </h1>
+
+            <p class="hero-subtitle">
+              A passionate Front-End Developer &amp; UI Designer focused on building fast,
+              accessible, and visually engaging websites using clean code and thoughtful design.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore Projects</a>
+              <a href="#about" class="btn btn-secondary">About Me</a>
+            </div>
+
+            <dl class="hero-stats">
+              <div class="stat-item">
+                <dt>Experience</dt>
+                <dd>2+ Years</dd>
+              </div>
+              <div class="stat-item">
+                <dt>Projects Built</dt>
+                <dd>15+ Sites</dd>
+              </div>
+              <div class="stat-item">
+                <dt>Focus</dt>
+                <dd>HTML &amp; CSS UI</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual">
+            <div class="profile-card">
+              <div class="profile-avatar">
+                <div class="profile-avatar-frame">
+                  <img
+                    src="sheru-bhai-avatar.jpg"
+                    alt="White lion Sheru Bhai style profile portrait for Aman Yadav"
+                    class="profile-avatar-img avatar-primary"
+                    width="200"
+                    height="200"
+                  />
+                  <img
+                    src="sheru-bhai-ok.jpg"
+                    alt="White lion Sheru Bhai lowering glasses, smiling, and showing the OK hand sign"
+                    class="profile-avatar-img avatar-secondary"
+                    width="200"
+                    height="200"
+                  />
+                </div>
+              </div>
+
+              <div class="profile-card-info">
+                <h2>Aman Yadav</h2>
+                <p>Web Developer &amp; UI Craftsman</p>
+                <div class="profile-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>Responsive UI</span>
+                </div>
+              </div>
+
+              <div class="floating-badge badge-top" aria-hidden="true">
+                <span>⚡</span> Fast &amp; Accessible
+              </div>
+              <div class="floating-badge badge-bottom" aria-hidden="true">
+                <span>🎨</span> Pixel Precision
+              </div>
+            </div>
+
+            <!-- Pure HTML & CSS Spotify-Style Sheru Bhai Music Player -->
+            <div class="spotify-card" aria-label="Sheru Bhai Song Player">
+              <div class="spotify-top">
+                <img src="sheru-bhai-avatar.jpg" alt="Sheru Bhai Track Cover" class="spotify-cover" width="54" height="54" />
+                <div class="spotify-meta">
+                  <div class="spotify-badge-row">
+                    <span class="spotify-pill">Spotify Style</span>
+                    <div class="spotify-eq" aria-hidden="true">
+                      <span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+                  <h3 class="spotify-title">Sheru Bhai — YouTube Sound</h3>
+                  <p class="spotify-artist">Sheru Bhai • Aman Yadav Mix</p>
+                </div>
+              </div>
+
+              <!-- Pure CSS Source Tabs (YouTube Track vs Local Beat) -->
+              <input type="radio" name="spotify-source" id="src-youtube" class="sr-only spotify-radio" checked />
+              <input type="radio" name="spotify-source" id="src-local" class="sr-only spotify-radio" />
+
+              <div class="spotify-tabs" role="tablist" aria-label="Choose audio source">
+                <label for="src-youtube" class="spotify-tab">▶ YouTube Sound</label>
+                <label for="src-local" class="spotify-tab">♫ Local Beat</label>
+              </div>
+
+              <div class="spotify-panel panel-youtube">
+                <div class="spotify-yt-wrap">
+                  <iframe
+                    class="spotify-yt-frame"
+                    src="https://www.youtube.com/embed/oExnJLbfmcg?rel=0"
+                    title="Sheru Bhai YouTube Sound Player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+                <div class="spotify-volume-guide">
+                  <span>🔉 Low / High 🔊 inside player</span>
+                  <a href="https://www.youtube.com/shorts/oExnJLbfmcg" target="_blank" rel="noopener noreferrer" class="spotify-ext-link">Open on YouTube ↗</a>
+                </div>
+              </div>
+
+              <div class="spotify-panel panel-local">
+                <div class="spotify-controls">
+                  <audio class="spotify-audio" controls loop preload="metadata">
+                    <source src="sheru-bhai-beat.wav" type="audio/wav" />
+                    Your browser does not support HTML5 audio.
+                  </audio>
+                  <div class="spotify-volume-guide">
+                    <span>🔉 Sound: Low</span>
+                    <span>Speaker slider adjusts volume</span>
+                    <span>High 🔊</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT SECTION ==================== -->
+      <section id="about" class="section section-alt" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">01 / Introduction</span>
+            <h2 id="about-title" class="section-title">About Me</h2>
+            <p class="section-desc">A quick look at who I am, what I love building, and how I work.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-story card">
+              <h3>Designing with clarity &amp; purpose</h3>
+              <p>
+                Hello! I'm <strong>Aman Yadav</strong>, a web creator who enjoys turning ideas into crisp,
+                user-friendly digital experiences. I believe great websites start with rock-solid
+                fundamentals: semantic HTML structure, thoughtful typography, and responsive CSS layouts.
+              </p>
+              <p>
+                Whether I'm designing a personal brand page, a landing site, or a complex multi-column
+                layout, I care deeply about visual hierarchy, smooth micro-interactions, and making sure
+                every screen size feels intentional.
+              </p>
+              <div class="about-highlights">
+                <div class="highlight-box">
+                  <strong>Clean Markup</strong>
+                  <span>Semantic, SEO-friendly HTML5</span>
+                </div>
+                <div class="highlight-box">
+                  <strong>Modern Layouts</strong>
+                  <span>CSS Grid, Flexbox &amp; Variables</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-details card">
+              <h3>Quick Profile</h3>
+              <ul class="detail-list">
+                <li>
+                  <span class="detail-label">Name</span>
+                  <span class="detail-value">Aman Yadav</span>
+                </li>
+                <li>
+                  <span class="detail-label">Role</span>
+                  <span class="detail-value">Front-End Developer</span>
+                </li>
+                <li>
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">India (Remote Friendly)</span>
+                </li>
+                <li>
+                  <span class="detail-label">Specialty</span>
+                  <span class="detail-value">HTML5, CSS3 &amp; Web Design</span>
+                </li>
+                <li>
+                  <span class="detail-label">Availability</span>
+                  <span class="detail-value status-open">Open to Projects</span>
+                </li>
+                <li>
+                  <span class="detail-label">Email</span>
+                  <span class="detail-value"><a href="mailto:aman.portfolio@example.com">aman.portfolio@example.com</a></span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS SECTION ==================== -->
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">02 / Capabilities</span>
+            <h2 id="skills-title" class="section-title">Skills &amp; Craft</h2>
+            <p class="section-desc">Core technologies and design principles I use to bring interfaces to life.</p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card skill-card">
+              <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+              <h3>Core Web</h3>
+              <p>Writing structured, accessible, and standards-compliant markup and styling.</p>
+              <div class="skill-bars">
+                <div class="bar-item">
+                  <div class="bar-label"><span>HTML5 &amp; Semantics</span><span>95%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--level: 95%;"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-label"><span>CSS3 / Grid / Flexbox</span><span>92%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--level: 92%;"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-label"><span>CSS Animations</span><span>85%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--level: 85%;"></div></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card skill-card">
+              <div class="skill-icon" aria-hidden="true">❖</div>
+              <h3>UI &amp; Responsive Design</h3>
+              <p>Crafting interfaces that adapt smoothly from mobile phones to ultrawide monitors.</p>
+              <div class="skill-bars">
+                <div class="bar-item">
+                  <div class="bar-label"><span>Mobile-First Layouts</span><span>90%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--level: 90%;"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-label"><span>Typography &amp; Color</span><span>88%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--level: 88%;"></div></div>
+                </div>
+                <div class="bar-item">
+                  <div class="bar-label"><span>Accessibility (WCAG)</span><span>84%</span></div>
+                  <div class="bar-track"><div class="bar-fill" style="--level: 84%;"></div></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card skill-card">
+              <div class="skill-icon" aria-hidden="true">⚙</div>
+              <h3>Workflow &amp; Tools</h3>
+              <p>Organizing scalable stylesheets, reusable components, and clean version control.</p>
+              <ul class="pill-cloud">
+                <li>CSS Custom Properties</li>
+                <li>BEM Naming</li>
+                <li>Figma to HTML</li>
+                <li>Cross-Browser QA</li>
+                <li>Git &amp; GitHub</li>
+                <li>VS Code</li>
+                <li>SVG Graphics</li>
+                <li>Performance Tuning</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS SECTION (PURE CSS FILTERING) ==================== -->
+      <section id="projects" class="section section-alt" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">03 / Selected Work</span>
+            <h2 id="projects-title" class="section-title">Featured Projects</h2>
+            <p class="section-desc">Filter projects below — powered 100% by CSS without a single line of JavaScript.</p>
+          </div>
+
+          <!-- Pure CSS Filter Controls -->
+          <div class="project-filter-wrapper">
+            <input type="radio" name="project-filter" id="filter-all" class="sr-only filter-radio" checked />
+            <input type="radio" name="project-filter" id="filter-web" class="sr-only filter-radio" />
+            <input type="radio" name="project-filter" id="filter-ui" class="sr-only filter-radio" />
+            <input type="radio" name="project-filter" id="filter-layout" class="sr-only filter-radio" />
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+              <label for="filter-all" class="filter-tab">All Work</label>
+              <label for="filter-web" class="filter-tab">Websites</label>
+              <label for="filter-ui" class="filter-tab">UI Components</label>
+              <label for="filter-layout" class="filter-tab">CSS Layouts</label>
+            </div>
+
+            <div class="projects-grid">
+              <!-- Project 1 -->
+              <article class="card project-card" data-category="web">
+                <div class="project-preview preview-1" aria-hidden="true">
+                  <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="20" y="20" width="280" height="140" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" />
+                    <circle cx="44" cy="40" r="5" fill="#f87171" />
+                    <circle cx="60" cy="40" r="5" fill="#fbbf24" />
+                    <circle cx="76" cy="40" r="5" fill="#34d399" />
+                    <rect x="44" y="64" width="120" height="16" rx="4" fill="#38bdf8" opacity="0.85" />
+                    <rect x="44" y="90" width="210" height="10" rx="4" fill="rgba(255,255,255,0.35)" />
+                    <rect x="44" y="108" width="170" height="10" rx="4" fill="rgba(255,255,255,0.2)" />
+                    <rect x="44" y="130" width="76" height="18" rx="9" fill="#34d399" />
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="project-tag">Website</span>
+                    <span class="project-year">2026</span>
+                  </div>
+                  <h3>Studio Landing Page</h3>
+                  <p>A crisp agency landing page featuring responsive hero typography, glass cards, and smooth anchor navigation.</p>
+                  <details class="project-details">
+                    <summary>Project Highlights</summary>
+                    <ul>
+                      <li>Built with semantic HTML5 &amp; CSS Grid</li>
+                      <li>Zero JavaScript responsive menu</li>
+                      <li>99+ Lighthouse performance ready</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="card project-card" data-category="ui">
+                <div class="project-preview preview-2" aria-hidden="true">
+                  <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="35" y="28" width="110" height="124" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.25)" />
+                    <rect x="165" y="28" width="120" height="56" rx="12" fill="rgba(129,140,248,0.3)" stroke="rgba(129,140,248,0.6)" />
+                    <rect x="165" y="96" width="120" height="56" rx="12" fill="rgba(52,211,153,0.25)" stroke="rgba(52,211,153,0.5)" />
+                    <circle cx="90" cy="68" r="20" fill="#818cf8" />
+                    <rect x="55" y="102" width="70" height="10" rx="5" fill="rgba(255,255,255,0.5)" />
+                    <rect x="65" y="120" width="50" height="8" rx="4" fill="rgba(255,255,255,0.25)" />
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="project-tag">UI Components</span>
+                    <span class="project-year">2026</span>
+                  </div>
+                  <h3>Pure CSS Pricing &amp; Tabs Kit</h3>
+                  <p>Interactive pricing tables, toggle switches, and accordion components crafted entirely with CSS selectors.</p>
+                  <details class="project-details">
+                    <summary>Project Highlights</summary>
+                    <ul>
+                      <li>Uses <code>:checked</code> &amp; <code>:focus-visible</code> states</li>
+                      <li>Accessible keyboard navigation</li>
+                      <li>Reusable CSS custom property tokens</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="card project-card" data-category="layout">
+                <div class="project-preview preview-3" aria-hidden="true">
+                  <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="24" y="24" width="84" height="132" rx="8" fill="rgba(56,189,248,0.24)" stroke="rgba(56,189,248,0.5)" />
+                    <rect x="118" y="24" width="84" height="62" rx="8" fill="rgba(255,255,255,0.1)" />
+                    <rect x="212" y="24" width="84" height="62" rx="8" fill="rgba(255,255,255,0.1)" />
+                    <rect x="118" y="96" width="178" height="60" rx="8" fill="rgba(52,211,153,0.22)" stroke="rgba(52,211,153,0.45)" />
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="project-tag">CSS Layout</span>
+                    <span class="project-year">2025</span>
+                  </div>
+                  <h3>Editorial Bento Grid</h3>
+                  <p>A magazine-inspired asymmetric Bento Grid showcasing fluid typography and subgrid alignment across breakpoints.</p>
+                  <details class="project-details">
+                    <summary>Project Highlights</summary>
+                    <ul>
+                      <li>Fluid spacing via <code>clamp()</code></li>
+                      <li>Auto-fit multi-column grid system</li>
+                      <li>Print stylesheet ready</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="card project-card" data-category="web">
+                <div class="project-preview preview-4" aria-hidden="true">
+                  <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="30" y="24" width="260" height="132" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+                    <path d="M50 120 Q110 55 170 105 T270 70" fill="none" stroke="#f472b6" stroke-width="4" stroke-linecap="round" />
+                    <circle cx="170" cy="105" r="6" fill="#38bdf8" />
+                    <circle cx="270" cy="70" r="6" fill="#34d399" />
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="project-tag">Website</span>
+                    <span class="project-year">2025</span>
+                  </div>
+                  <h3>Coffee Roastery Showcase</h3>
+                  <p>Warm editorial product showcase website with menu cards, story timeline, and responsive reservation form.</p>
+                  <details class="project-details">
+                    <summary>Project Highlights</summary>
+                    <ul>
+                      <li>Custom warm palette &amp; serif/sans pairing</li>
+                      <li>Native HTML form validation states</li>
+                      <li>Optimized responsive card grids</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <!-- Project 5 -->
+              <article class="card project-card" data-category="ui">
+                <div class="project-preview preview-5" aria-hidden="true">
+                  <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="55" y="34" width="210" height="112" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(251,191,36,0.5)" />
+                    <rect x="78" y="58" width="90" height="14" rx="7" fill="#fbbf24" />
+                    <rect x="78" y="84" width="164" height="10" rx="5" fill="rgba(255,255,255,0.3)" />
+                    <rect x="78" y="104" width="120" height="10" rx="5" fill="rgba(255,255,255,0.2)" />
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="project-tag">UI Components</span>
+                    <span class="project-year">2025</span>
+                  </div>
+                  <h3>Minimalist Profile Card Pack</h3>
+                  <p>A collection of glassmorphic and neumorphic profile cards with hover reveals and status badges.</p>
+                  <details class="project-details">
+                    <summary>Project Highlights</summary>
+                    <ul>
+                      <li>CSS backdrop-filter glass effects</li>
+                      <li>Keyframe pulse &amp; subtle elevation</li>
+                      <li>Dark &amp; light theme ready</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+
+              <!-- Project 6 -->
+              <article class="card project-card" data-category="layout">
+                <div class="project-preview preview-6" aria-hidden="true">
+                  <svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="70" y1="30" x2="70" y2="150" stroke="rgba(56,189,248,0.5)" stroke-width="3" />
+                    <circle cx="70" cy="48" r="8" fill="#38bdf8" />
+                    <circle cx="70" cy="90" r="8" fill="#818cf8" />
+                    <circle cx="70" cy="132" r="8" fill="#34d399" />
+                    <rect x="96" y="38" width="170" height="20" rx="6" fill="rgba(255,255,255,0.14)" />
+                    <rect x="96" y="80" width="150" height="20" rx="6" fill="rgba(255,255,255,0.14)" />
+                    <rect x="96" y="122" width="180" height="20" rx="6" fill="rgba(255,255,255,0.14)" />
+                  </svg>
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="project-tag">CSS Layout</span>
+                    <span class="project-year">2024</span>
+                  </div>
+                  <h3>Interactive Resume Timeline</h3>
+                  <p>Structured single-page CV and career timeline layout designed for readability on screen and in PDF print.</p>
+                  <details class="project-details">
+                    <summary>Project Highlights</summary>
+                    <ul>
+                      <li>CSS pseudo-element timeline spine</li>
+                      <li>Clean <code>@media print</code> formatting</li>
+                      <li>High-contrast readable typography</li>
+                    </ul>
+                  </details>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== EXPERIENCE & EDUCATION TIMELINE ==================== -->
+      <section id="journey" class="section" aria-labelledby="journey-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">04 / Background</span>
+            <h2 id="journey-title" class="section-title">Experience &amp; Education</h2>
+            <p class="section-desc">Milestones that shaped my skills in web design and front-end craft.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content card">
+                <span class="timeline-date">2025 — Present</span>
+                <h3>Freelance Web Designer &amp; Front-End Builder</h3>
+                <p class="timeline-place">Independent / Remote</p>
+                <p>Designing and coding custom static portfolio sites, landing pages, and responsive layouts tailored for creators and small businesses.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content card">
+                <span class="timeline-date">2024 — 2025</span>
+                <h3>UI &amp; Responsive Web Design Practice</h3>
+                <p class="timeline-place">Personal Projects &amp; Open Challenges</p>
+                <p>Built 15+ responsive web interfaces mastering CSS Grid, Flexbox, custom properties, accessibility standards, and pure-CSS interactive patterns.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content card">
+                <span class="timeline-date">2022 — 2025</span>
+                <h3>Bachelor's / Computer Science &amp; Web Foundations</h3>
+                <p class="timeline-place">University / Academic Coursework</p>
+                <p>Studied core computing fundamentals, web architecture, human-computer interaction, and structured software design.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT SECTION ==================== -->
+      <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">05 / Get In Touch</span>
+            <h2 id="contact-title" class="section-title">Let's Work Together</h2>
+            <p class="section-desc">Have a project in mind or want to say hello? Send a message or reach out directly.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info card">
+              <h3>Connect with me</h3>
+              <p>I'm always happy to chat about web design, front-end collaborations, or new opportunities.</p>
+
+              <ul class="contact-links">
+                <li>
+                  <a href="mailto:aman.portfolio@example.com" class="contact-link-item">
+                    <span class="contact-icon" aria-hidden="true">✉</span>
+                    <div>
+                      <strong>Email</strong>
+                      <span>aman.portfolio@example.com</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                    <span class="contact-icon" aria-hidden="true">⌘</span>
+                    <div>
+                      <strong>GitHub</strong>
+                      <span>github.com/aman-profile</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                    <span class="contact-icon" aria-hidden="true">in</span>
+                    <div>
+                      <strong>LinkedIn</strong>
+                      <span>linkedin.com/in/aman-profile</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form card" action="mailto:aman.portfolio@example.com" method="post" enctype="text/plain">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or idea..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message via Email</button>
+              <p class="form-note">Uses your default email client — no tracking scripts or external servers.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2026 <strong>Aman Yadav</strong>. Built purely with HTML5 &amp; CSS3.</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- ==================== PURE HTML & CSS AI CHATBOX ==================== -->
+    <aside class="ai-chat-widget" aria-label="Aman Yadav AI Chat Assistant">
+      <input type="checkbox" id="chat-toggle" class="sr-only chat-checkbox" />
+
+      <div class="chat-panel" role="dialog" aria-label="Chat with Aman's Buddy">
+        <div class="chat-header">
+          <div class="chat-header-info">
+            <img src="sheru-bhai-avatar.jpg" alt="Aman's Assistant Avatar" class="chat-avatar" width="38" height="38" />
+            <div>
+              <strong>Sheru • Aman's Buddy</strong>
+              <span class="chat-status"><span class="chat-online-dot" aria-hidden="true"></span> Active now • Usually replies fast</span>
+            </div>
+          </div>
+          <label for="chat-toggle" class="chat-close" aria-label="Close AI chatbox">✕</label>
+        </div>
+
+        <div class="chat-body">
+          <div class="chat-msg bot">
+            <p>Hey there! 😊 Good to see you on <strong>Aman Yadav's</strong> site. Ask me anything below, or just say hi!</p>
+          </div>
+
+          <!-- Pure CSS Interactive Prompt Radios -->
+          <input type="radio" name="ai-topic" id="ai-q1" class="sr-only ai-radio" checked />
+          <input type="radio" name="ai-topic" id="ai-q2" class="sr-only ai-radio" />
+          <input type="radio" name="ai-topic" id="ai-q3" class="sr-only ai-radio" />
+          <input type="radio" name="ai-topic" id="ai-q4" class="sr-only ai-radio" />
+
+          <div class="chat-prompts" aria-label="Quick Questions">
+            <label for="ai-q1" class="chat-chip">Hey, who's Aman?</label>
+            <label for="ai-q2" class="chat-chip">What does he build?</label>
+            <label for="ai-q3" class="chat-chip">Show me his work</label>
+            <label for="ai-q4" class="chat-chip">Can I hire him?</label>
+          </div>
+
+          <div class="chat-thread">
+            <div class="chat-pair pair-q1">
+              <div class="chat-msg user"><p>Hey! So who's Aman Yadav?</p></div>
+              <div class="chat-typing" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="chat-msg bot reply-1"><p>Hey! Aman's a front-end developer and UI designer who honestly loves obsessing over clean layouts and smooth little details.</p></div>
+              <div class="chat-msg bot reply-2"><p>Fun fact: this whole portfolio — even our chat right now — was built using only HTML &amp; CSS, zero JavaScript! 😄</p></div>
+            </div>
+
+            <div class="chat-pair pair-q2">
+              <div class="chat-msg user"><p>Nice! What kind of things does he build?</p></div>
+              <div class="chat-typing" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="chat-msg bot reply-1"><p>Mostly fast, mobile-friendly websites, crisp landing pages, and custom UI components using HTML5, CSS Grid, Flexbox, and SVG art.</p></div>
+              <div class="chat-msg bot reply-2"><p>He really cares about making pages feel smooth and sharp on every screen — phone or desktop.</p></div>
+            </div>
+
+            <div class="chat-pair pair-q3">
+              <div class="chat-msg user"><p>Got any examples I can check out?</p></div>
+              <div class="chat-typing" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="chat-msg bot reply-1"><p>For sure! Scroll up or tap <a href="#projects">Featured Projects</a> — there's a studio landing page, a Bento grid, and pure CSS UI kits.</p></div>
+              <div class="chat-msg bot reply-2"><p>You can even filter them by category right on the page. Let me know which one catches your eye!</p></div>
+            </div>
+
+            <div class="chat-pair pair-q4">
+              <div class="chat-msg user"><p>Sounds awesome — how do I reach him?</p></div>
+              <div class="chat-typing" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="chat-msg bot reply-1"><p>He's open to freelance gigs and full-time roles right now! Just drop a quick note below or email <a href="mailto:aman.portfolio@example.com">aman.portfolio@example.com</a>.</p></div>
+              <div class="chat-msg bot reply-2"><p>Or head over to the <a href="#contact">Contact section</a> anytime — he'll get right back to you!</p></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="chat-input-bar" action="mailto:aman.portfolio@example.com" method="post" enctype="text/plain">
+          <label for="ai-chat-input" class="sr-only">Write a message to Aman</label>
+          <input type="text" id="ai-chat-input" name="chat_message" placeholder="Say hi or write a message to Aman..." required />
+          <button type="submit" class="chat-send-btn" aria-label="Send message">➤</button>
+        </form>
+      </div>
+
+      <label for="chat-toggle" class="chat-fab" title="Chat with Aman AI">
+        <span class="chat-fab-icon" aria-hidden="true">✦</span>
+        <span class="chat-fab-text">AI Chat</span>
+        <span class="chat-fab-dot" aria-hidden="true"></span>
+      </label>
+    </aside>
+  </div>
+</body>
+</html>
